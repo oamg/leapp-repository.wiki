@@ -1,5 +1,3 @@
-Tests
--------
 You can implement two types of tests for an actor in the leapp-repository:
 - Functional tests
      - These tests provide fabricated input messages for the actor, check the output messages and check for side effects stated in the actor's description.
