@@ -1,5 +1,5 @@
 The gpg-signatures.json file stores and maps RPM GPG key fingerprints and names when imported to RPM's DB.
-JSON file don't allow comments, therefore documenting here, hope it helps someone one day.
+JSON files don't allow comments, therefore documenting here, hope it helps someone one day.
 
 ## RHEL
 https://access.redhat.com/security/team/key
