@@ -66,16 +66,17 @@ No public website? Some are available here: https://wiki.almalinux.org/repos/Alm
 ```
 {
     "keys": [
-        "51d6647ec21ad6ea", -- ?
+        "51d6647ec21ad6ea", -- Alma Linux legacy
         "d36cb86cb86b3716", -- Alma Linux 9
         "2ae81e8aced7258b", -- Alma Linux 8
-        "429785e181b961a5", -- ?
+        "429785e181b961a5", -- Alma Linux ELevate key
         "d07bf2a08d50eb66"  -- ?
     ],
     "key-rpms": [
         "gpg-pubkey-3abb34f8-5ffd890e", -- Alma Linux legacy
         "gpg-pubkey-ced7258b-6525146f", -- Alma Linux 8
-        "gpg-pubkey-b86b3716-61e69f29"  -- Alma Linux 9
+        "gpg-pubkey-b86b3716-61e69f29", -- Alma Linux 9
+        "gpg-pubkey-81b961a5-64106f70", -- Alma Linux ELevate key
     ],
     "obsoleted-keys": {
         "7": [],
